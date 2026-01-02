@@ -1,0 +1,15 @@
+{
+  "name": "SamHarbi",
+  "version": "1.0.0",
+  "description": "A HTML/CSS to Markdown GitHub profile generator",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js && magick render.png -transparent green render.png"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer": "^24.34.0"
+  },
+  "author": "Sameer Al Harbi",
+  "license": "AGPL-3.0-only"
+}
